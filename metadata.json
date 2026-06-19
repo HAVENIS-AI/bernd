@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Bernt’s Simple Football Portal",
+  "description": "A user-friendly, high-contrast web app for senior fans to easily access live football streams and match highlights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
